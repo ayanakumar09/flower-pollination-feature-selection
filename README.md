@@ -108,6 +108,3 @@ data/               the dataset
 Yang, X.-S. (2012). *Flower Pollination Algorithm for Global Optimization.*
 Unconventional Computation and Natural Computation, LNCS 7445, 240–249.
 
-## Authors
-
-Ayana Kumar (2023UCA1877) and Kriti Mathur (2023UCA1845).
